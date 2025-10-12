@@ -414,7 +414,7 @@ index 959590c..6744882 100644
 +                            book
 +                            <span class="absolute top-auto -bottom-1 -right-1 -left-8 h-2 bg-gradient-to-r bg-hover-reveal from-powder_blue-300 from-40% to-slate_gray-100 to-60% rounded-full bg-left group-hover:bg-right transition-all duration-500"></span>
 +                        </span>
-+                    </h1>
++                    </h2>
 +                </a>`;
 +		parent.appendChild(logo);
  	}
