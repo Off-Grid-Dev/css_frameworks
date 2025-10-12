@@ -43,7 +43,7 @@
 - **Date:** 2025-10-12 10:00:16
 - **Author:** skinnyK
 
-This commit represents the initial project setup with the entire codebase (5,732 lines across 32 files).
+**Note:** Despite the commit message "small color change", this commit actually contains the initial project setup with the full codebase (5,732 lines across 32 files). The differences with main are in 3 files where improvements-for-portfolio has an enhanced footer and color change, while main has an updated README.
 
 ### main Branch Updates
 - **Commit:** `3a3f0a7` - "Update README.md"  
@@ -59,7 +59,7 @@ This commit added comprehensive documentation to the README.
 ```bash
 # Combine best features from both branches:
 git checkout main
-git cherry-pick 36d5e1e -- src/components/layout/SkinnyFooter.ts src/pages/SkinnyHome.ts
+git checkout 36d5e1e -- src/components/layout/SkinnyFooter.ts src/pages/SkinnyHome.ts
 # Keep the comprehensive README from main
 ```
 
