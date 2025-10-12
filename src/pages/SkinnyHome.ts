@@ -14,7 +14,7 @@ class SkinnyHome extends HTMLElement {
 		wrapper.className =
 			'max-w-wrapper bg-slate-100 mx-auto desk:p-chub desk:pt-med pad:p-med pad:pt-squish mob:p-skinny';
 		wrapper.innerHTML = `			
-				<h1 class="text-4xl text-slate-900">Home</h1>
+				<h1 class="text-4xl text-tea_green-400">Home</h1>
 				<p class="text-tea_green-400">This is the home page.</p>
 				<skinny-welcome></skinny-welcome>			
 			`;
